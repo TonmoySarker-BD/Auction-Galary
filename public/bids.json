@@ -1,0 +1,57 @@
+[
+    {
+      "id": 1,
+      "title": "Vintage Rolex Submariner Watch",
+      "description": "Classic stainless steel dive watch from the 1980s with original box and papers.",
+      "currentBidPrice": 12500.00,
+      "timeLeft": "2d 4h 30m",
+      "bidsCount": 15,
+      "image": "https://example.com/images/rolex-submariner.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Apple MacBook Pro 16-inch (M3)",
+      "description": "Latest Apple MacBook Pro with M3 chip, 32GB RAM, and 1TB SSD.",
+      "currentBidPrice": 1850.50,
+      "timeLeft": "1d 12h 5m",
+      "bidsCount": 22,
+      "image": "https://example.com/images/macbook-pro-m3.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Autographed Michael Jordan Jersey",
+      "description": "Chicago Bulls jersey signed by Michael Jordan, framed with certificate of authenticity.",
+      "currentBidPrice": 7400.00,
+      "timeLeft": "3d 1h 0m",
+      "bidsCount": 18,
+      "image": "https://example.com/images/jordan-jersey.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Sony Alpha a7 IV Camera Bundle",
+      "description": "Full-frame mirrorless camera with 28-70mm lens, extra battery, and carrying case.",
+      "currentBidPrice": 2100.00,
+      "timeLeft": "5h 45m",
+      "bidsCount": 10,
+      "image": "https://example.com/images/sony-a7iv.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Tesla Model S Diecast Model",
+      "description": "1:18 scale model of Tesla Model S in midnight silver metallic, fully detailed interior.",
+      "currentBidPrice": 85.75,
+      "timeLeft": "12h 20m",
+      "bidsCount": 8,
+      "image": "https://example.com/images/tesla-models-diecast.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Antique Persian Rug (8x10 ft)",
+      "description": "Handwoven Persian rug with traditional patterns and rich colors. Excellent condition.",
+      "currentBidPrice": 3200.00,
+      "timeLeft": "4d 2h 15m",
+      "bidsCount": 12,
+      "image": "https://example.com/images/persian-rug.jpg"
+    }
+]
+  
