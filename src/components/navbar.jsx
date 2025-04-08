@@ -6,7 +6,7 @@ const Navbar = () => {
             <div className="navbar bg-base-100 px-[5%] shadow-sm" >
 
                 <div className="navbar-start">
-                    <a className="btn btn-ghost text-xl"><span className='font-extralight text-[#003ea4]'>Auction</span> <span className='text-[#ffd337] font-bold'>Gallery</span></a>
+                    <a className="btn-ghost text-3xl"><span className='font-extralight text-[#003ea4]'>Auction</span> <span className='text-[#ffd337] font-bold'>Gallery</span></a>
                 </div>
 
 
