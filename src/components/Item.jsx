@@ -2,9 +2,8 @@ import React from 'react';
 import { FaRegHeart , FaHeart  } from "react-icons/fa6";
 
 
-const Item = ({item}) => {
+const Item = ({item , handleBid}) => {
     
-    console.log(item)
     return (
 
         <tr>
@@ -29,7 +28,8 @@ const Item = ({item}) => {
             </td>
             <td>{item.timeLeft} left</td>
             <th>
-                <button className="text-3xl "><FaRegHeart /> <FaHeart color='red'/></button>
+            {/* <FaRegHeart /> */}
+                <button className="text-3xl " onClick={()=> handleBid(item)}> <FaHeart color='red'/></button>
             </th>
         </tr>
 

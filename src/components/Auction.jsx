@@ -1,8 +1,17 @@
 import React, { useEffect, useState } from 'react';
 import Item from './Item';
+import { FaRegHeart, FaHeart } from "react-icons/fa6";
 
 
 const Auction = () => {
+
+    const [bid, setBid] = useState([]);
+
+    const handleBid = (item) => {
+        setBid([...bid, item])
+        console.log(item)
+    }
+
 
     const [items, setItems] = useState([])
 
@@ -19,8 +28,8 @@ const Auction = () => {
             <p>Discover and bid on extraordinary items</p>
 
 
-            <div className='flex gap-10 mt-5'>
-                <div className='w-9/12 bg-white rounded-lg'>
+            <div className='grid grid-cols-[3fr_1fr] gap-10 mt-5 items-start'>
+                <div className=' bg-white rounded-lg'>
 
 
                     <div className=''>
@@ -37,19 +46,59 @@ const Auction = () => {
                                 </thead>
                                 <tbody>
                                     {
-                                        items.map((item)=> <Item key={item.id} item= {item}></Item>)
+                                        items.map((item) => <Item key={item.id} item={item} handleBid={handleBid}></Item>)
                                     }
-                                   
+
                                 </tbody>
-                        
+
                             </table>
                         </div>
                     </div>
 
                 </div>
 
-                <div className='w-3/12 bg-white rounded-lg'>
-                    <h1>favourite section</h1>
+                <div className=' bg-white rounded-lg'>
+                    <div className="overflow-x-auto">
+                        <table className="table">
+                            {/* head */}
+                            <thead>
+                                <tr>
+                                    <th colSpan={4} className="text-center py-4">
+                                        <div className="flex justify-center items-center gap-2 text-4xl text-black">
+                                            <FaRegHeart size={32} />
+                                            Favourite Items
+                                        </div>
+                                    </th>
+                                </tr>
+                            </thead>
+
+
+
+                            <tbody>
+                                <tr>
+                                    <td colSpan={4} className="text-center py-6">
+                                        <h2 className="font-bold text-xl mb-2">No favorites yet</h2>
+                                        <p>Click the heart icon on any item to add it to your favorites</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+
+
+
+                            {/* foot */}
+                            <tfoot>
+                                <tr className="text-black text-xl">
+                                    <td colSpan={1} className="">Total Bids Amount</td>
+                                    <td className="text-right">$0000</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+
+
+                    {
+                        bid.map((item) => <p>{item.title}</p>)
+                    }
 
                 </div>
             </div>
