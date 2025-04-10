@@ -1,10 +1,15 @@
 import React from 'react';
 import { FaRegHeart, FaHeart } from "react-icons/fa6";
+import { toast } from 'react-toastify';
 
 const Item = ({ item, handleBid, isFavourite }) => {
+
+    const notify = () => toast.success(`${item.title} added to favorites!`);
+
     const handleClick = () => {
         if (!isFavourite) {
             handleBid(item);
+            notify();
         }
     };
 

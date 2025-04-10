@@ -6,7 +6,10 @@ const Navbar = () => {
             <div className="navbar bg-base-100 px-[5%] shadow-sm" >
 
                 <div className="navbar-start">
-                    <a className="btn-ghost text-3xl"><span className='font-extralight text-[#003ea4]'>Auction</span> <span className='text-[#ffd337] font-bold'>Gallery</span></a>
+                    <a href="#" className="btn btn-ghost text-3xl">
+                        <span className='font-extralight text-[#003ea4]'>Auction</span>
+                        <span className='text-[#ffd337] font-bold'>Gallery</span>
+                    </a>
                 </div>
 
 
@@ -37,7 +40,9 @@ const Navbar = () => {
                     <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar">
                         <div className="w-10 rounded-full">
                             <img
-                                src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+                                src="https://i.postimg.cc/VsJzs7By/Tonmoy-Sarker.jpg"
+                                alt="User Avatar"
+                            />
                         </div>
                     </div>
 

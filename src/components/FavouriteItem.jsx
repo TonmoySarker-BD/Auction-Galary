@@ -1,7 +1,11 @@
 import React from 'react';
 import { IoClose } from "react-icons/io5";
+import { toast } from 'react-toastify';
 
-const FavouriteItem = ({ item , handleRemoveBid}) => {
+
+
+const FavouriteItem = ({ item, handleRemoveBid }) => {
+    const notify = () => toast.error(`${item.title} Remove to favorites!`);
     return (
         <tr>
             <td colSpan={4}>
@@ -21,7 +25,11 @@ const FavouriteItem = ({ item , handleRemoveBid}) => {
 
                     <div className="ml-4" >
                         <div className='-mt-10'>
-                            <button onClick={()=> handleRemoveBid(item.id)} className=" hover:text-red-700">
+                            <button onClick={() => {
+                                handleRemoveBid(item.id);
+                                notify();
+                            }}
+                                className=" hover:text-red-700">
                                 <IoClose size={20} />
                             </button>
                         </div>
