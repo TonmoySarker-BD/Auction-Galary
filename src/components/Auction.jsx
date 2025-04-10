@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import Item from './Item';
-import { FaRegHeart, FaHeart } from "react-icons/fa6";
+import { FaRegHeart } from "react-icons/fa6";
+import FavouriteItem from './FavouriteItem';
 
 
 const Auction = () => {
@@ -9,8 +10,15 @@ const Auction = () => {
 
     const handleBid = (item) => {
         setBid([...bid, item])
-        console.log(item)
     }
+
+    const handleRemoveBid = (id) => {
+        const remaingBid = bid.filter((bid) => bid.id !== id)
+        setBid(remaingBid)
+
+    }
+
+    const total = bid.reduce((sum, item) => sum + item.currentBidPrice, 0);
 
 
     const [items, setItems] = useState([])
@@ -75,12 +83,22 @@ const Auction = () => {
 
 
                             <tbody>
-                                <tr>
-                                    <td colSpan={4} className="text-center py-6">
-                                        <h2 className="font-bold text-xl mb-2">No favorites yet</h2>
-                                        <p>Click the heart icon on any item to add it to your favorites</p>
-                                    </td>
-                                </tr>
+                                {
+                                    bid.length > 0 ? (
+                                        bid.map((item) => (
+                                            <FavouriteItem key={item.id} item={item} handleRemoveBid={handleRemoveBid} />
+                                        ))
+                                    ) : (
+                                        <tr>
+                                            <td colSpan={4} className="text-center py-6">
+                                                <h2 className="font-bold text-xl mb-2">No favorites yet</h2>
+                                                <p>Click the heart icon on any item to add it to your favorites</p>
+                                            </td>
+                                        </tr>
+                                    )
+                                }
+
+
                             </tbody>
 
 
@@ -89,16 +107,12 @@ const Auction = () => {
                             <tfoot>
                                 <tr className="text-black text-xl">
                                     <td colSpan={1} className="">Total Bids Amount</td>
-                                    <td className="text-right">$0000</td>
+                                    <td className="text-right">${total.toFixed(2)}</td>
                                 </tr>
                             </tfoot>
                         </table>
                     </div>
 
-
-                    {
-                        bid.map((item) => <p>{item.title}</p>)
-                    }
 
                 </div>
             </div>
