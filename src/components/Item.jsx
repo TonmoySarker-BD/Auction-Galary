@@ -1,4 +1,6 @@
 import React from 'react';
+import { FaRegHeart , FaHeart  } from "react-icons/fa6";
+
 
 const Item = ({item}) => {
     
@@ -11,8 +13,8 @@ const Item = ({item}) => {
                     <div className="avatar">
                         <div className="mask rounded-md h-12 w-12">
                             <img
-                            // {item.image}
-                                src="https://img.daisyui.com/images/profile/demo/2@94.webp"
+                            
+                                src={item.image}
                                 alt="Avatar Tailwind CSS Component" />
                         </div>
                     </div>
@@ -27,7 +29,7 @@ const Item = ({item}) => {
             </td>
             <td>{item.timeLeft} left</td>
             <th>
-                <button className="text-4xl text-red-500">❤︎</button>
+                <button className="text-3xl "><FaRegHeart /> <FaHeart color='red'/></button>
             </th>
         </tr>
 

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import Item from './Item';
 
+
 const Auction = () => {
 
     const [items, setItems] = useState([])
@@ -36,7 +37,7 @@ const Auction = () => {
                                 </thead>
                                 <tbody>
                                     {
-                                        items.map((item)=> <Item item= {item}></Item>)
+                                        items.map((item)=> <Item key={item.id} item= {item}></Item>)
                                     }
                                    
                                 </tbody>
