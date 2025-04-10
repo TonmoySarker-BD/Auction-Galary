@@ -31,7 +31,7 @@ const Item = ({ item, handleBid, isFavourite }) => {
             <td>{item.timeLeft} left</td>
             <th>
                 <button
-                    className={`text-3xl ${isFavourite ? 'cursor-not-allowed' : 'hover:scale-110 transition-transform duration-200'}`}
+                    className={`text-3xl ${isFavourite ? 'cursor-not-allowed' : 'cursor-pointer hover:scale-110 transition-transform duration-200'}`}
                     onClick={handleClick}
                     disabled={isFavourite}
                 >

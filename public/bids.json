@@ -52,6 +52,33 @@
       "timeLeft": "4d 2h 15m",
       "bidsCount": 12,
       "image": "https://i.postimg.cc/J4jHpsCv/Antique-Persian-Rug.avif"
+    },
+    {
+      "id": 7,
+      "title": "Antique Santos Crown French Jeweled Ormolu",
+      "description": "Good antique condition throughout with general signs of wear commensurate with age use. No missing stones.",
+      "currentBidPrice": 9900.00,
+      "timeLeft": "1d 2h 30m",
+      "bidsCount": 69,
+      "image": "https://i.postimg.cc/B6kNS2kg/crown.webp"
+    },
+    {
+      "id": 8,
+      "title": "Moussaieff Red Diamond",
+      "description": "Red diamonds are the rarest and some of the most expensive in the world. Also known as Fancy Reds, they come in a variety of shades ranging from orange-red to brownish red.",
+      "currentBidPrice": 49500.00,
+      "timeLeft": "2d 12h 20m",
+      "bidsCount": 80,
+      "image": "https://i.postimg.cc/3r9JcnMm/diamond.webp"
+    },
+    {
+      "id": 9,
+      "title": "Antique Vintage Crystal Perfume Bottles ",
+      "description": "Round glass bottle with butterfly lid and flowers decorated green color enamel,looks beautiful and elegant",
+      "currentBidPrice": 5900.00,
+      "timeLeft": "3d 5h 10m",
+      "bidsCount": 29,
+      "image": "https://i.postimg.cc/3WMLB2ZR/Vintage-perfume.jpg"
     }
 ]
   

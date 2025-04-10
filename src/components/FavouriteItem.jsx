@@ -29,7 +29,7 @@ const FavouriteItem = ({ item, handleRemoveBid }) => {
                                 handleRemoveBid(item.id);
                                 notify();
                             }}
-                                className=" hover:text-red-700">
+                                className="cursor-pointer hover:text-red-700">
                                 <IoClose size={20} />
                             </button>
                         </div>

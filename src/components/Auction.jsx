@@ -35,7 +35,7 @@ const Auction = () => {
 
 
     return (
-        <div className='bg-slate-300 px-[5%] py-40'>
+        <div className='bg-slate-300 px-[5%] py-20'>
             <h1 className='text-[#0e2954] font-bold text-5xl py-5'>Active Auctions</h1>
             <p>Discover and bid on extraordinary items</p>
 
