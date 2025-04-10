@@ -9,8 +9,12 @@ const Auction = () => {
     const [bid, setBid] = useState([]);
 
     const handleBid = (item) => {
-        setBid([...bid, item])
-    }
+        const alreadyAdded = bid.find(b => b.id === item.id);
+        if (!alreadyAdded) {
+            setBid([...bid, item]);
+        }
+    };
+
 
     const handleRemoveBid = (id) => {
         const remaingBid = bid.filter((bid) => bid.id !== id)
@@ -43,7 +47,6 @@ const Auction = () => {
                     <div className=''>
                         <div className="overflow-x-auto ">
                             <table className="table">
-                                {/* head */}
                                 <thead>
                                     <tr className='text-black'>
                                         <th>Items</th>
@@ -54,7 +57,17 @@ const Auction = () => {
                                 </thead>
                                 <tbody>
                                     {
-                                        items.map((item) => <Item key={item.id} item={item} handleBid={handleBid}></Item>)
+                                        items.map((item) => {
+                                            const isFavourite = bid.some(b => b.id === item.id);
+                                            return (
+                                                <Item
+                                                    key={item.id}
+                                                    item={item}
+                                                    handleBid={handleBid}
+                                                    isFavourite={isFavourite}
+                                                />
+                                            );
+                                        })
                                     }
 
                                 </tbody>
@@ -89,12 +102,13 @@ const Auction = () => {
                                             <FavouriteItem key={item.id} item={item} handleRemoveBid={handleRemoveBid} />
                                         ))
                                     ) : (
-                                        <tr>
+                                        <tr key="no-favorites">
                                             <td colSpan={4} className="text-center py-6">
                                                 <h2 className="font-bold text-xl mb-2">No favorites yet</h2>
                                                 <p>Click the heart icon on any item to add it to your favorites</p>
                                             </td>
                                         </tr>
+
                                     )
                                 }
 
